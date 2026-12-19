@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hassan Abdelshafy · AI Engineer</title>
+<meta name="claude:search" content="A personal portfolio website for an AI engineer working on speech recognition and LLM systems. Visitors read about his experience, projects, thesis research and skills, and find links to his code and contact details. It opens with a bold blue band and an animated waveform over a code-switched Arabic and English transcript. Also known as a developer portfolio, personal site or online CV.">
+<meta name="description" content="Hassan Abdelshafy, AI engineer focused on speech recognition and LLM systems. Projects, research and experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="#top">Hassan Abdelshafy</a>
+    <nav class="scroll">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="role">AI Engineer · Speech and LLM systems</p>
+      <h1>I build AI that listens to how people really talk.</h1>
+      <p class="lede">Speech recognition for Arabic and code-switched speech, and the LLM services that turn what was said into something useful. Based in Cairo, M.Sc. student in Computer Science.</p>
+      <div class="cta">
+        <a class="btn solid" href="#projects">See my projects</a>
+        <a class="btn line" href="https://github.com/HassanAbdelshafy21">GitHub</a>
+        <a class="btn line" href="#contact">Contact me</a>
+      </div>
+    </div>
+
+    <figure class="listen" aria-label="Illustration: a waveform and its code-switched transcript">
+      <div class="listen-head">
+        <span class="dot"></span>
+        <span>Transcribing</span>
+        <span class="lang">AR · EN</span>
+      </div>
+      <svg id="wave" role="img" aria-label="Animated speech waveform"></svg>
+      <div class="tokens" id="tokens"></div>
+      <figcaption>Illustration: me introducing myself in Egyptian Arabic and switching into English mid-sentence, the kind of speech my thesis works on.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <div class="wrap about">
+    <h2>Arabic speech is my focus, and I ship it end to end.</h2>
+    <div class="about-body">
+      <p>I'm an AI engineer working on Arabic speech and LLM systems. My M.Sc. thesis at AASTMT is on Egyptian Arabic–English code-switched speech recognition, and I've built an ASR-based Quran recitation scoring system and a fine-tuned Egyptian Arabic dialect translation model published on Hugging Face.</p>
+      <p>In my current role as an AI engineer, I deploy and serve LLMs with vLLM and FastAPI for an enterprise platform in the MENA market. I'm comfortable across the whole ML lifecycle: data, fine-tuning with LoRA, evaluation, and containerized deployment. I also teach, as a teaching assistant at MTI and AASTMT.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Studying</dt><dd>M.Sc. Computer Science, AASTMT</dd></div>
+      <div><dt>Degree</dt><dd>B.Sc. CS &amp; AI, MTI, 2024 · GPA 3.44</dd></div>
+      <div><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
+      <div><dt>Languages</dt><dd>Arabic (native), English (fluent)</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience in production and in the classroom</h2>
+    <ol class="timeline" id="jobs"></ol>
+  </div>
+</section>
+
+<section id="projects" class="band alt">
+  <div class="wrap">
+    <h2>Projects with numbers I can stand behind</h2>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap research">
+    <div>
+      <p class="kicker">M.Sc. thesis · AASTMT · proposal approved Nov 2026</p>
+      <h2>Where should LoRA go inside Whisper for code-switched speech?</h2>
+      <p>Egyptians switch between Arabic and English inside a single sentence, and general ASR models stumble on it. My thesis tests targeted LoRA placement in Whisper-large-v3-turbo: adapting the encoder, the decoder, the cross-attention, or all layers, trained on a synthetic code-switched corpus and run on a single 16 GB GPU.</p>
+      <p>The second part builds a GraphRAG knowledge graph from the research itself, so an LLM asked about the topic answers from those sources instead of guessing.</p>
+    </div>
+    <div>
+      <ol class="steps" id="steps"></ol>
+      <div class="evalset">
+        <p class="evalnum"><strong>17.3 h</strong> of evaluation audio, 9,024 clips across six test and dev sets</p>
+        <div class="sets" id="sets"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="band">
+  <div class="wrap">
+    <h2>Tools I use every week</h2>
+    <div class="skills" id="skillgrid"></div>
+    <p class="cert">Certificate: <a href="https://academy.langchain.com/certificates/07j1srecfb">Foundation: Introduction to LangGraph, LangChain Academy</a></p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Open to AI engineering roles in speech, LLMs and agents.</h2>
+      <p>On-site, hybrid or remote. The fastest way to reach me is email.</p>
+    </div>
+    <ul class="links">
+      <li><a href="mailto:hassan.abdelshafy14@gmail.com"><span>Email</span>hassan.abdelshafy14@gmail.com</a></li>
+      <li><a href="https://linkedin.com/in/hassanabdelshafy"><span>LinkedIn</span>linkedin.com/in/hassanabdelshafy</a></li>
+      <li><a href="https://github.com/HassanAbdelshafy21"><span>GitHub</span>github.com/HassanAbdelshafy21</a></li>
+      <li><a href="https://huggingface.co/HassanAbdelshafy1"><span>Hugging Face</span>huggingface.co/HassanAbdelshafy1</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">© <span id="yr">2026</span> Hassan Abdelshafy</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
